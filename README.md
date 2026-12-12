@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg">
-  <img width="100%" src="./profile-light.svg" alt="anq308 - Middle Full-Stack Developer. Ключевой стек: HTML5 / CSS3 / Tailwind, JavaScript / TypeScript, Vue 3 / React, PHP / Laravel, REST API / SQL, PHPUnit / Playwright, Node.js / Git / CI.">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg?v=2">
+  <img width="100%" src="./profile-light.svg?v=2" alt="anq308 - Middle Full-Stack Developer. Ключевой стек: HTML5 / CSS3 / Tailwind, JavaScript / TypeScript, Vue 3 / React, PHP / Laravel, REST API / SQL, Node.js / Git / CI, PHPUnit / Playwright.">
 </picture>
 
 ### 02 / Стек и компетенции · Middle Full-Stack

@@ -10,15 +10,15 @@ from urllib.request import Request, urlopen
 OWNER = "anq308"
 ROOT = Path(__file__).resolve().parent
 
-# Self-assessed Middle Full-Stack proficiency bars (realistic Middle range, 75-90%)
+# Realistic self-assessed Middle Full-Stack proficiency bars (45-75%, markup ~80%)
 STACK_LEVELS = [
-    ("HTML5 / CSS3 / Tailwind", 90, "Strong"),
-    ("JavaScript / TypeScript", 86, "Middle+"),
-    ("Vue 3 / React", 84, "Middle+"),
-    ("PHP / Laravel", 82, "Middle"),
-    ("REST API / SQL", 80, "Middle"),
-    ("PHPUnit / Playwright", 78, "Middle"),
-    ("Node.js / Git / CI", 76, "Middle"),
+    ("HTML5 / CSS3 / Tailwind", 80),
+    ("JavaScript / TypeScript", 74),
+    ("Vue 3 / React", 68),
+    ("PHP / Laravel", 66),
+    ("REST API / SQL", 62),
+    ("Node.js / Git / CI", 54),
+    ("PHPUnit / Playwright", 48),
 ]
 
 
@@ -82,17 +82,17 @@ def render(rows, dark):
     text(92, 263, "Ключевой стек и уровень", 25, weight=600)
     text(964, 263, f"MIDDLE FULL-STACK · {len(rows):02d} REPOS", 13, muted, spacing=1, anchor="end")
 
-    # Bar coordinates: label on left (36..300), track 310..850 (width 540), percent on right (964)
-    text(310, 306, "Junior", 12, muted)
-    text(580, 306, "Middle", 12, muted, anchor="middle")
-    text(850, 306, "100%", 12, muted, anchor="end")
+    # Bar coordinates: label on left (36..295), track 305..895 (width 590), percent on right (964)
+    text(305, 306, "0%", 12, muted)
+    text(600, 306, "50%", 12, muted, anchor="middle")
+    text(895, 306, "100%", 12, muted, anchor="end")
 
-    for index, (name, pct, grade) in enumerate(STACK_LEVELS):
+    for index, (name, pct) in enumerate(STACK_LEVELS):
         y = 342 + index * 46
         text(36, y + 4, name, 19)
-        parts.append(f'<rect x="310" y="{y - 12}" width="540" height="8" rx="4" fill="{track}"/>')
-        parts.append(f'<rect x="310" y="{y - 12}" width="{540 * pct / 100:.2f}" height="8" rx="4" fill="{fg}"/>')
-        text(964, y + 4, f"{pct}% · {grade}", 15, muted if grade == "Middle" else fg, anchor="end")
+        parts.append(f'<rect x="305" y="{y - 12}" width="590" height="8" rx="4" fill="{track}"/>')
+        parts.append(f'<rect x="305" y="{y - 12}" width="{590 * pct / 100:.2f}" height="8" rx="4" fill="{fg}"/>')
+        text(964, y + 4, f"{pct}%", 18, fg, anchor="end")
 
     bottom = 342 + len(STACK_LEVELS) * 46
     text(36, bottom + 18, "Практический стек full-stack разработки · интерфейсы, серверная логика, БД и автотесты", 16, muted)
