@@ -1,15 +1,18 @@
 {
-  "updated": "2026-12-16T17:25:08.180655+00:00",
+  "updated": "2026-12-17T13:28:19.728972+00:00",
   "languages": {
-    "JavaScript": 1922556,
-    "CSS": 501187,
+    "JavaScript": 1989764,
+    "CSS": 510608,
     "HTML": 396260,
     "Vue": 493092,
     "PHP": 497289,
     "TypeScript": 16715,
     "Blade": 73231,
-    "PowerShell": 1518,
-    "Python": 1753
+    "PowerShell": 5914,
+    "Python": 14368,
+    "C++": 391882,
+    "Lua": 62219,
+    "CMake": 4993
   },
   "repositories": [
     {
@@ -140,6 +143,19 @@
         "HTML": 743
       },
       "url": "https://github.com/anq308/Yandexgmae"
+    },
+    {
+      "name": "ZALUPA",
+      "languages": {
+        "C++": 391882,
+        "JavaScript": 67208,
+        "Lua": 62219,
+        "Python": 12615,
+        "CSS": 9421,
+        "CMake": 4993,
+        "PowerShell": 4396
+      },
+      "url": "https://github.com/anq308/ZALUPA"
     }
   ]
 }
